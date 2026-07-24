@@ -55,6 +55,7 @@ onMounted(() => {
 <style scoped>
 :deep(.mapboxgl-ctrl-top-left) {
   top: 120px;
+  z-index: 1000;
 }
 :deep(.l7-control-container .l7-top) {
   top: 120px;

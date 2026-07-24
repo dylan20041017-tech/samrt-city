@@ -33,7 +33,7 @@
         <template #default>
           <div class="measure-list">
             <div v-for="(item, index) in measureList" :key="index" class="item">
-              <router-link :to="'measure' + item.path">
+              <router-link :to="'/measure' + item.path">
                 <div class="icon">
                   <i :class="['iconfont', item.icon]"></i>
                 </div>
