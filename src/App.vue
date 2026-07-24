@@ -18,7 +18,7 @@ import bottom from "@/components/bottom.vue";
 import useControl from "@/hook/useControl";
 
 const { proxy } = getCurrentInstance();
-console.log(proxy);
+// console.log(proxy);
 
 
 

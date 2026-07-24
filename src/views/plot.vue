@@ -32,7 +32,7 @@
       <template #header>三甲医院</template>
       <template #content>
         <div class="list">
-          <div class="item" v-for="item in hospitals">
+          <div class="item" v-for="item in hospitals" :key="item.name">
             <div class="icon">
               <img :src="item.path" alt="" />
             </div>
@@ -45,7 +45,7 @@
       <template #header>高校学生统计 </template>
       <template #content>
         <div class="list">
-          <div class="item" v-for="item in schools">
+          <div class="item" v-for="item in schools" :key="item.name">
             <div class="icon">
               <img :src="item.path" alt="" />
             </div>
