@@ -27,7 +27,7 @@
             <div class="icon">
               <i class="iconfont icon-chizi"></i>
             </div>
-            <div class="name">地球自转</div>
+            <div class="name">测量</div>
           </div>
         </template>
         <template #default>
