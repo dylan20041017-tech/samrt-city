@@ -23,8 +23,7 @@ console.log(proxy);
 
 
 onMounted(() => {
-  let token = `REMOVED_TOKEN`;
-  mapboxgl.accessToken = token;
+  mapboxgl.accessToken = import.meta.env.VITE_MAPBOX_TOKEN;
   const map = new mapboxgl.Map({
     container: "map", // container id
     style: "mapbox://styles/mapbox/dark-v11",
