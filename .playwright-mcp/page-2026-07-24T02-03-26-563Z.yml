@@ -1,0 +1,53 @@
+- generic [active] [ref=f14e1]:
+  - generic [ref=f14e2]:
+    - generic [ref=f14e3]:
+      - generic [ref=f14e4]: 智慧城市-武汉
+      - generic [ref=f14e5]:
+        - generic [ref=f14e6]: 2026-07-24
+        - generic [ref=f14e7]: 10:03:26
+    - generic [ref=f14e8]:
+      - region "Map" [ref=f14e9]
+      - generic [ref=f14e11]:
+        - button "Zoom in" [ref=f14e12] [cursor=pointer]
+        - button "Zoom out" [ref=f14e14] [cursor=pointer]
+        - button "Reset bearing to north" [ref=f14e16]
+      - generic:
+        - generic:
+          - button "全屏" [ref=f14e18] [cursor=pointer]
+          - button "地图样式" [ref=f14e21] [cursor=pointer]
+        - link [ref=f14e26] [cursor=pointer]:
+          - /url: https://l7.antv.antgroup.com/
+          - img "AntV logo" [ref=f14e27]
+        - link [ref=f14e29] [cursor=pointer]:
+          - /url: https://www.x-zd.com
+          - img "AntV logo" [ref=f14e30]
+        - generic: 300 m
+    - generic [ref=f14e34]:
+      - link " 地球自转" [ref=f14e36] [cursor=pointer]:
+        - /url: /rotate
+        - generic [ref=f14e37]: 
+        - generic [ref=f14e39]: 地球自转
+      - link " 控制台" [ref=f14e41] [cursor=pointer]:
+        - /url: /plot
+        - generic [ref=f14e42]: 
+        - generic [ref=f14e44]: 控制台
+      - link " 城市建筑" [ref=f14e46] [cursor=pointer]:
+        - /url: /city
+        - generic [ref=f14e47]: 
+        - generic [ref=f14e49]: 城市建筑
+      - link " 航线图" [ref=f14e51] [cursor=pointer]:
+        - /url: /fly
+        - generic [ref=f14e52]: 
+        - generic [ref=f14e54]: 航线图
+      - link " 查询" [ref=f14e56] [cursor=pointer]:
+        - /url: /search
+        - generic [ref=f14e57]: 
+        - generic [ref=f14e59]: 查询
+      - link " 桥梁" [ref=f14e61] [cursor=pointer]:
+        - /url: /bridge
+        - generic [ref=f14e62]: 
+        - generic [ref=f14e64]: 桥梁
+      - generic [ref=f14e65]:
+        - generic [ref=f14e66]: 
+        - generic [ref=f14e68]: 地球自转
+  - generic:    

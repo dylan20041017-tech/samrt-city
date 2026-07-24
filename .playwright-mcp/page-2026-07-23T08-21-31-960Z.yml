@@ -1,0 +1,21 @@
+- generic [ref=f4e2]:
+  - generic [ref=f4e3]:
+    - generic [ref=f4e4]: 智慧城市-武汉
+    - generic [ref=f4e5]:
+      - generic [ref=f4e6]: 2026-07-23
+      - generic [ref=f4e7]: 16:21:31
+  - generic [ref=f4e8]:
+    - region "Map" [ref=f4e9]
+    - list [ref=f4e12]:
+      - link "Mapbox" [ref=f4e13] [cursor=pointer]:
+        - /url: https://www.mapbox.com/about/maps
+        - text: © Mapbox
+      - link "OpenStreetMap" [ref=f4e14] [cursor=pointer]:
+        - /url: https://www.openstreetmap.org/copyright/
+        - text: © OpenStreetMap
+      - link "Map feedback" [ref=f4e15] [cursor=pointer]:
+        - /url: https://apps.mapbox.com/feedback/?owner=mapbox&id=dark-v11&access_token=REMOVED_TOKEN#/114.3/30.5/14
+        - text: Improve this map
+    - link [ref=f4e17] [cursor=pointer]:
+      - /url: https://l7.antv.antgroup.com/
+      - img "AntV logo" [ref=f4e18]

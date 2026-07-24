@@ -1,5 +1,10 @@
 <template>
+  <top />
   <div id="map"></div>
+  <bottom />
+  <router-view />
+
+
 </template>
 
 <script setup>
@@ -7,17 +12,15 @@ import mapboxgl from "mapbox-gl";
 import { Scene, Mapbox } from "@antv/l7";
 import { onMounted, getCurrentInstance } from "vue";
 import request from "@/api/request";
-import { getFlyEnd } from "@/api/module/flyEnd";
 import { useAsync } from "@/hook/useAsync";
+import top from "@/components/top.vue";
+import bottom from "@/components/bottom.vue";
+import useControl from "@/hook/useControl";
 
 const { proxy } = getCurrentInstance();
 console.log(proxy);
 
-useAsync(getFlyEnd, {
-  onSuccess: function (res) {
-    console.log(res);
-  },
-});
+
 
 onMounted(() => {
   let token = `REMOVED_TOKEN`;
@@ -33,11 +36,28 @@ onMounted(() => {
     map: new Mapbox({
       mapInstance: map,
     }),
+    logoVisible: false,
   });
+
+  map.on("move", () => {
+    const center = map.getCenter();
+    console.log(center);
+    map.setFog({
+      color: `hsl(0,0,${Math.abs(center.lng) / 360})`,
+      "high-color": `hsl(0,0,${Math.abs(center.lng) / 360})`,
+    });
+  });
+
+  useControl(scene);
   proxy.$global.scene = scene;
 });
 </script>
 
 <style scoped>
-
+:deep(.mapboxgl-ctrl-top-left) {
+  top: 120px;
+}
+:deep(.l7-control-container .l7-top) {
+  top: 120px;
+}
 </style>
