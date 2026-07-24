@@ -13,7 +13,6 @@ export const useLeftTop = () => {
   ]);
   let res = people_data.value.map((d) => ({ ...d, value: d.value + 2 }));
   people_data.value = res;
-  //   setInterval(() => {
   //         // data.value.forEach(item => {
   //         //       item.value = item.value * Math.random()
   //         // })
