@@ -40,7 +40,6 @@ onMounted(() => {
 
   map.on("move", () => {
     const center = map.getCenter();
-    console.log(center);
     map.setFog({
       color: `hsl(0,0,${Math.abs(center.lng) / 360})`,
       "high-color": `hsl(0,0,${Math.abs(center.lng) / 360})`,
